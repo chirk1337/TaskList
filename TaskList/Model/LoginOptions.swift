@@ -6,6 +6,7 @@ import Foundation
 enum LoginOptions {
     case apple
     case google
+    case facebook
    
     
     var displayName: String {
@@ -14,6 +15,8 @@ enum LoginOptions {
             return "Войти через Apple"
         case .google:
             return "Войти через Google"
+        case .facebook:
+            return "Войти через Facebook"
         }
     }
 }
